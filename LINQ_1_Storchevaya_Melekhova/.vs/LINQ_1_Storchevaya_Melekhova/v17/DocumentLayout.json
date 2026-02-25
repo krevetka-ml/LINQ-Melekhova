@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5263FBF-9643-456D-9B65-888BB1A5311E}|LINQ_1_Storchevaya_Melekhova.csproj|D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5263FBF-9643-456D-9B65-888BB1A5311E}|LINQ_1_Storchevaya_Melekhova.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5263FBF-9643-456D-9B65-888BB1A5311E}|LINQ_1_Storchevaya_Melekhova.csproj|d:\\2 \u043A\u0443\u0440\u0441\\\u043E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\linq_1_storchevaya_melekhova\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5263FBF-9643-456D-9B65-888BB1A5311E}|LINQ_1_Storchevaya_Melekhova.csproj|solutionrelative:person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\Person.cs",
+              "RelativeDocumentMoniker": "Person.cs",
+              "ToolTip": "D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\Person.cs",
+              "RelativeToolTip": "Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBoAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:36:08.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\2 \u043A\u0443\u0440\u0441\\\u041E\u0441\u043D \u0430\u043B\u0433\u043E\u0440\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\LINQ_1_Storchevaya_Melekhova\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:34:38.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

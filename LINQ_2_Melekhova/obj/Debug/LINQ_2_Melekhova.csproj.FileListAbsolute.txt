@@ -1,0 +1,10 @@
+D:\2 курс\УП\LINQ_2_Melekhova\bin\Debug\LINQ_2_Melekhova.exe.config
+D:\2 курс\УП\LINQ_2_Melekhova\bin\Debug\LINQ_2_Melekhova.exe
+D:\2 курс\УП\LINQ_2_Melekhova\bin\Debug\LINQ_2_Melekhova.pdb
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.csproj.AssemblyReference.cache
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.Form1.resources
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.Properties.Resources.resources
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.csproj.GenerateResource.cache
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.csproj.CoreCompileInputs.cache
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.exe
+D:\2 курс\УП\LINQ_2_Melekhova\obj\Debug\LINQ_2_Melekhova.pdb
